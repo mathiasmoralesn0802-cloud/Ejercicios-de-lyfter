@@ -1,0 +1,4 @@
+nuevo registro
+Estoy aprendiendo en python
+Estoy aprendiendo Python
+:\Users\Fmoli\AppData\Local\Python\pythoncore-3.14-64\python.exe "c:/Users/Fmoli/Desktop/lyfter/archivos extra.py"
