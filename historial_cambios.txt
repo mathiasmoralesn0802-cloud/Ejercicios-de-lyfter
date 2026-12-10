@@ -1,0 +1,41 @@
+HISTORIAL DE CAMBIOS DEL REPOSITORIO
+
+Commit: 4553969
+Descripción: Agregar ejercicios de IT Essentials y lógica de programación.
+
+¿Qué cambió?
+Se agregaron siete archivos de ejercicios correspondientes a los módulos de IT Essentials y Lógica de Programación.
+
+¿Por qué se realizó el cambio?
+Para organizar y guardar los ejercicios realizados durante el curso dentro del repositorio de GitHub.
+
+Commit: ce6b77d
+Descripción: Merge pull request #1.
+
+¿Qué cambió?
+Se integraron a la rama principal los ejercicios que estaban en la rama ejercicios-listos.
+
+¿Por qué se realizó el cambio?
+Para incorporar los ejercicios al proyecto principal después del Pull Request.
+
+----------------------------
+
+Commit: 1ebb7a9
+Descripción: Uploading first exercises.
+
+¿Qué cambió?
+Se subieron los primeros ejercicios al repositorio.
+
+¿Por qué se realizó el cambio?
+Para comenzar a almacenar y organizar los trabajos realizados durante el curso.
+
+----------------------------
+
+Commit: 587ab28
+Descripción: Initial commit.
+
+¿Qué cambió?
+Se creó el repositorio con sus archivos iniciales.
+
+¿Por qué se realizó el cambio?
+Para establecer la base del proyecto y comenzar a utilizar Git y GitHub.
